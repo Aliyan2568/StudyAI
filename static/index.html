@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -267,7 +266,6 @@
             margin-top: 20px;
         }
 
-
         @media (max-width: 650px) {
             .tools {
                 grid-template-columns: 1fr;
@@ -510,7 +508,6 @@
         let quizScore = 0;
         let quizAnswered = false;
 
-
         function escapeHTML(value) {
             return String(value).replace(/[&<>"']/g, character => ({
                 "&": "&amp;",
@@ -550,7 +547,6 @@
                 correct_answer: correctAnswer
             };
         }
-
 
         async function generate(type) {
             const result = document.getElementById("result");
